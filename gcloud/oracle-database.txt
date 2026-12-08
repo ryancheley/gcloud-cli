@@ -93,6 +93,9 @@ GROUPS
      goldengate-deployments
         Manage Goldengate Deployment resources.
 
+     locations
+        Manage Location resources.
+
      odb-networks
         Manage Odb Network resources.
 

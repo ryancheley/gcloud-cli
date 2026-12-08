@@ -39,6 +39,9 @@ GROUPS
      materialized-views
         Manage Bigtable materialized views.
 
+     memory-layers
+        Manage Cloud Bigtable memory layers.
+
      operations
         Manage Cloud Bigtable operations.
 
