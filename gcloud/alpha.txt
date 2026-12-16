@@ -235,7 +235,8 @@ GROUPS
         (ALPHA) Manage billing accounts and associate them with projects.
 
      blockchain-node-engine
-        (ALPHA) Create and manipulate Blockchain Node Engine resources.
+        (ALPHA) (DEPRECATED) Create and manipulate Blockchain Node Engine
+        resources.
 
      blockchain-validator
         (ALPHA) (DEPRECATED) Manage blockchain validator configurations.

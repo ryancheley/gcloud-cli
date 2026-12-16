@@ -15,26 +15,8 @@ GCLOUD WIDE FLAGS
 GROUPS
     GROUP is one of the following:
 
-     entries
-        Manage entries in Data Catalog.
-
-     entry-groups
-        (DEPRECATED) Manage entry groups in Data Catalog.
-
-     tag-templates
-        (DEPRECATED) Manage tag templates in Data Catalog.
-
-     tags
-        (DEPRECATED) Manage tags in Data Catalog.
-
      taxonomies
         Manage taxonomies in Data Catalog.
-
-COMMANDS
-    COMMAND is one of the following:
-
-     search
-        (DEPRECATED) Search Data Catalog for resources that match a query.
 
 NOTES
     These variants are also available:
